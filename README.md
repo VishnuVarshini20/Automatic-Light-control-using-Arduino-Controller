@@ -63,10 +63,63 @@ LDR Features of LDR are as follows:
 
 
 ## PROGRAM:
+```
+int sensorPin = A0;
+
+int sensorValue = 0;
+
+void setup()
+
+{
+
+Serial.begin(9600);
+
+pinMode(13, OUTPUT);
+
+}
+
+void loop()
+
+{
+
+sensorValue = analogRead(sensorPin);
+
+Serial.print("OUTPUT:");
+
+Serial.println(sensorValue);
+
+delay(500);
+
+if(sensorValue<=400)
+
+{
+
+digitalWrite(13, HIGH);
+
+delay(500);
+
+}
+
+else
+
+{
+
+digitalWrite(13, LOW);
+
+delay(500);
+
+}
+
+}
+```
 
 ## CIRCUIT DIAGRAM:
+<img width="934" height="498" alt="image" src="https://github.com/user-attachments/assets/b62a70f6-9baa-48b5-8d1a-0cf8845f6790" />
+
 
 ## OUTPUT:
+<img width="939" height="504" alt="image" src="https://github.com/user-attachments/assets/23636c56-4f7a-4dae-8b5f-c4a5dff31e2e" />
+
 
 ## RESULT:
 Thus the automatic light controller was designed and simulated using LDR and Arduino UNO controller.
